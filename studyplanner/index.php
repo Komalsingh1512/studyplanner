@@ -7,3 +7,4 @@ if (isset($_SESSION['user_id'])) {
     echo " hi my name is komal kummari singh ";
 }
 exit();
+// php -S 127.0.0.1:8000 -t .
